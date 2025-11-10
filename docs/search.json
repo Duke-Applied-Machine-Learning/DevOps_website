@@ -1,0 +1,107 @@
+[
+  {
+    "objectID": "syllabus.html",
+    "href": "syllabus.html",
+    "title": "DevOps Training Program",
+    "section": "",
+    "text": "Lectures\nSaturdays 2:00pm - 3:00pm\nSocial Sciences 139\n\n\nOffice Hours\nSaturdays 3:00pm - 4:00pm\nSocial Sciences 139\n\n\nProject Showcase\nSaturday, Oct 25, 2pm - 3pm\nWilkinson 139"
+  },
+  {
+    "objectID": "syllabus.html#overview",
+    "href": "syllabus.html#overview",
+    "title": "DevOps Training Program",
+    "section": "Overview:",
+    "text": "Overview:\nDuke Applied ML’s DevOps Program aims to equip current DAML Senior Engineers the practical understanding of technical skills to deploy end-to-end projects.\nThe program will be quarterly-long and serve as an introductory overview of DevOps –– from containerization, CI/CD, cloud computing, frontend, and backend.\nThe program also involves deploying your own LLM, referencing the content that is covered through the workshops.\nSuccessful completion of both the workshops and the final project will give Senior Engineers the requirement to become Principal Engineers, that allows them to work as project managers for our client/internal projects."
+  },
+  {
+    "objectID": "syllabus.html#project",
+    "href": "syllabus.html#project",
+    "title": "DevOps Training Program",
+    "section": "Project:",
+    "text": "Project:\nAn LLM model predetermined by the instructors. Each student will apply the concepts covered in class to deploy this.\nThere will be in-person work sessions with the team following project assignment (Saturdays 3-4pm, SocSci 139)"
+  },
+  {
+    "objectID": "syllabus.html#syllabus",
+    "href": "syllabus.html#syllabus",
+    "title": "DevOps Training Program",
+    "section": "Syllabus",
+    "text": "Syllabus\nThese cover foundational DevOps concepts.\nSYLLABUS NOT CURRENTLY UPDATE FOR THIS SEMESTER - WILL BE CHANGED SOON."
+  },
+  {
+    "objectID": "syllabus.html#schedule",
+    "href": "syllabus.html#schedule",
+    "title": "DevOps Training Program",
+    "section": "Schedule",
+    "text": "Schedule\n\n\n\n\nWeek\n\n\nDate\n\n\nTopic\n\n\nDescription\n\n\n\n\n\n\n1\n\n\nSat Aug 30\n\n\nCloud Computing\n\n\nCloud stuff\n\n\n\n\n2\n\n\nSat Sep 06\n\n\nCI/CD\n\n\nCI/CD stuff\n\n\n\n\n3\n\n\nSat Sep 13\n\n\nfrontend\n\n\nReact\n\n\n\n\n4\n\n\nSat Sep 20\n\n\nbackend\n\n\nbackend stuff\n\n\n\n\n5\n\n\nSat Sep 27\n\n\nContainerization\n\n\nDocker stuff"
+  },
+  {
+    "objectID": "syllabus.html#suggested-pre-requisites",
+    "href": "syllabus.html#suggested-pre-requisites",
+    "title": "DevOps Training Program",
+    "section": "Suggested Pre-Requisites:",
+    "text": "Suggested Pre-Requisites:\nWe recommend prospective Senior Engineers to have the following programming experiences:\n\nCS101 or CS201 concurrently, or taken CS courses in high school (AP or not)\nFamiliarity to code with Python\nBasic Understanding of Linear Algebra or Multivariable Calculus"
+  },
+  {
+    "objectID": "syllabus.html#attendance",
+    "href": "syllabus.html#attendance",
+    "title": "DevOps Training Program",
+    "section": "Attendance:",
+    "text": "Attendance:\nSynchronously attend the workshop each week (in-person preferred, Zoom if they cannot attend the workshop in-person). If Senior Engineers miss a workshop more than 3 times without advance notice or reasonable cause, they’ll be unable to be promoted to principal engineers. Reasonable causes for not attending workshops are either a) an immovable conflict during the time of the workshop or b) sickness/serious personal matters.\nThose who have permanent scheduling conflicts during the time of the workshop must notify the division leads when the training program starts, and can attend workshops asynchronously via recordings.\nDuring any missed workshop, the Senior Engineer is encouraged to read the slides for that week."
+  },
+  {
+    "objectID": "project.html#getting-started",
+    "href": "project.html#getting-started",
+    "title": "Projects",
+    "section": "Getting Started:",
+    "text": "Getting Started:\n\nIDE:\nWe strongly recommend VSCode. It’s well-integrated with a bunch of technologies, languages, packages, etc. If you have another environment, run it by us first.\n\n\nPackage Management:\nWe strongly recommend using some kind of virtual environment. It’s good practice for real-world development and you may need it already depending on the libraries you choose to use. You can decide between venvs and conda Conda https://docs.conda.io/projects/conda/en/latest/user-guide/concepts/environments.html https://docs.conda.io/projects/conda/en/4.6.0/user-guide/tasks/manage-environments.html# Venv https://realpython.com/python-virtual-environments-a-primer/ https://docs.python.org/3/library/venv.html Setting up on VSCode: https://code.visualstudio.com/docs/python/environments Make sure everything is standardized within your group. Everyone should have the same version of Python, same version of every library, etc. See https://www.freecodecamp.org/news/python-requirementstxt-explained/\n\n\nVersion Control:\nCreate a GitHub repository that your group will work from. Follow these tutorials\nFirst, make a GitHub SSH key using this link: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent Then follow these tutorials to make a repo and clone https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository Then, create your own branch. If all team members work directly on the main branch, you will inevitably run into merge conflicts. It’s thus industry standard to manage a project with multiple branches. In our case, each team member will have their own branch that they push their changes to. After, you can create a pull request to merge to the main branch. If this is new to you, I highly recommend reading this tutorial on GitHub branch management: https://www.atlassian.com/git/tutorials/using-branches"
+  },
+  {
+    "objectID": "faq.html#common-questions",
+    "href": "faq.html#common-questions",
+    "title": "FAQ",
+    "section": "Common Questions",
+    "text": "Common Questions\n\n\nI don’t have AITP certification, can I still take this course?\nA: You can, but note that you will not receive any certification that will allow you to be promoted to a Principal Engineer, nor be eligible to work on our internal/client projects.\n\n\n\nCan I work on a DAML project while I work through the course?\nA: You must receive AITP certification first. Afterwards, you will take this course alongside your DAML project.\n\n\n\nOther questions post here"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DevOps Program",
+    "section": "",
+    "text": "Welcome to DAML’s DevOps!\nThis course page is for our DevOps Program at Duke offered to AITP-certified members. Students learn how to deploy models into practical applications, which will allow them to deliver quality projects for our operations.\n\n\n\n\n Arjun Mahesh Instructor\n\n\n Arnav Jindal Instructor"
+  },
+  {
+    "objectID": "index.html#information",
+    "href": "index.html#information",
+    "title": "DevOps Program",
+    "section": "Information",
+    "text": "Information\nLectures\nSaturdays, 2:00–3:00 pm. Usually in Social Sciences 139, though do check the schedule for exceptions.\nCommunication\nSlack (link to be posted)\nContact\narjun.mahesh@duke.org"
+  },
+  {
+    "objectID": "index.html#logistics",
+    "href": "index.html#logistics",
+    "title": "DevOps Program",
+    "section": "Logistics",
+    "text": "Logistics\nSuggested Prerequisites\n- Some understanding of Linear Algebra - Python programming\nRequired Requisite - AITP Certification\nGrading\n- Attendance 10 %\n- Final project 90 %\nAssignments\n- Check the schedule for notes on final project milestones - Late days: 2 maximum"
+  },
+  {
+    "objectID": "index.html#teaching-assistants",
+    "href": "index.html#teaching-assistants",
+    "title": "DevOps Program",
+    "section": "Teaching Assistants",
+    "text": "Teaching Assistants\n\n\n TA Name 1\nTA\n\n\n TA Name 2\nTA\n\n\n TA Name 3\nTA"
+  },
+  {
+    "objectID": "recordings.html",
+    "href": "recordings.html",
+    "title": "DevOps Program",
+    "section": "",
+    "text": "To be updated soon!"
+  }
+]

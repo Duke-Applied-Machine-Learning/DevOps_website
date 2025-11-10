@@ -1,0 +1,45 @@
+---
+title: "FAQ"
+subtitle: "FAQ - Fall 2025"
+fontsize: 12pt
+toc: false
+format: 
+  html: default
+  pdf:
+    mainfont: "Times New Roman"
+    sansfont: "Times New Roman"
+    include-in-header:
+      - text: |
+          \makeatletter
+          \def\maketitle{
+            \begin{center}
+              {\normalfont\huge\@title}
+            \end{center}
+            \vskip 1em
+            \begin{center}
+              {\normalfont\large\@subtitle}
+            \end{center}
+            \vskip 1em
+          }
+          \makeatother
+---
+
+<br>
+
+## Common Questions
+
+<br>
+
+### I don't have AITP certification, can I still take this course?
+
+A: You can, but note that you will not receive any certification that will allow you to be promoted to a Principal Engineer, nor be eligible to work on our internal/client projects. 
+
+<br>
+
+### Can I work on a DAML project while I work through the course?
+
+A: You must receive AITP certification first. Afterwards, you will take this course alongside your DAML project.
+
+<br>
+
+### Other questions post here

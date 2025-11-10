@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - data
+  render:
+    - "*.qmd"
+
+website:
+  title: "DevOps"
+  search: false
+  navbar:
+    logo: logos/daml_logo-2.png
+    logo-alt: DAML logo
+    background: "#00539B" 
+    foreground: "#FFFFFF"
+    right:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: project.qmd
+        text: Projects
+      - href: recordings.qmd
+        text: Recordings
+      - href: faq.qmd
+        text: FAQ
+
+format:
+  html:
+    theme: cosmo
+    mainfont: Lato
+    css: styles.css
+    toc: false

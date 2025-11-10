@@ -1,0 +1,87 @@
+---
+title: ""
+page-layout: full
+css: styles.css
+---
+
+::: {.hero}
+::: {.hero-left}
+# DevOps Program
+
+**Welcome to DAML's DevOps!**
+
+
+This course page is for our DevOps Program at Duke offered to AITP-certified members. Students learn how to deploy models into practical applications, which will allow them to deliver quality projects for our operations.
+:::
+
+::: {.hero-right}
+::: {.instructors}
+::: {.profile}
+![](logos/arjun.jpeg){width=120px}
+**Arjun Mahesh**
+<span class="role">Instructor</span>
+:::
+
+::: {.profile}
+![](logos/arnav.png){width=120px}
+**Arnav Jindal**
+<span class="role">Instructor</span>
+:::
+
+:::
+:::
+:::
+
+
+## Information
+
+**Lectures**  
+Saturdays, 2:00–3:00 pm. Usually in Social Sciences 139, though do check the [schedule](syllabus.qmd#schedule) for exceptions.
+
+**Communication**  
+Slack (link to be posted)
+
+**Contact**  
+arjun.mahesh@duke.org 
+
+## Logistics
+
+**Suggested Prerequisites**  
+- Some understanding of Linear Algebra 
+- Python programming  
+
+**Required Requisite**
+- AITP Certification
+
+**Grading**  
+- Attendance 10 %  
+- Final project 90 %  
+
+**Assignments**  
+- Check the [schedule](syllabus.qmd#schedule) for notes on final project milestones
+- Late days: 2 maximum
+
+<!-- NEW TA SECTION -->
+::: {.ta-section}
+## Teaching Assistants
+
+::: {.tas}
+::: {.profile}
+![](logos/ta1.jpg){width=120px}
+**TA Name 1**  
+<span class="role">TA</span>
+:::
+
+::: {.profile}
+![](logos/ta2.jpg){width=120px}
+**TA Name 2**  
+<span class="role">TA</span>
+:::
+
+::: {.profile}
+![](logos/ta3.jpg){width=120px}
+**TA Name 3**  
+<span class="role">TA</span>
+:::
+:::
+::: 

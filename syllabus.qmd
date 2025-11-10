@@ -1,0 +1,139 @@
+---
+title: "DevOps Training Program"
+subtitle: "Syllabus - Fall 2025"
+fontsize: 12pt
+toc: true
+format: 
+  html: default
+  pdf:
+    mainfont: "Times New Roman"
+    sansfont: "Times New Roman"
+    include-in-header:
+      - text: |
+          \makeatletter
+          \def\maketitle{
+            \begin{center}
+              {\normalfont\huge\@title}
+            \end{center}
+            \vskip 1em
+            \begin{center}
+              {\normalfont\large\@subtitle}
+            \end{center}
+            \vskip 1em
+          }
+          \makeatother
+---
+
+#### Meetings
+
++------------------+-----------------------------+------------------------+
+| Lectures         | Saturdays 2:00pm - 3:00pm   | Social Sciences 139    |
++------------------+-----------------------------+------------------------+
+| Office Hours     | Saturdays 3:00pm - 4:00pm   | Social Sciences 139    |
++------------------+-----------------------------+------------------------+
+| Project Showcase | Saturday, Oct 25, 2pm - 3pm | Wilkinson 139          |
++------------------+-----------------------------+------------------------+
+
+<br>
+
+# DAML DevOps Program Fall 2025 Overview
+
+<br>
+
+## Overview:
+
+**Duke Applied ML’s DevOps Program** aims to equip current DAML Senior Engineers the practical understanding of technical skills to deploy end-to-end projects.
+
+The program will be **quarterly-long** and serve as an introductory overview of DevOps –– from containerization, CI/CD, cloud computing, frontend, and backend.
+
+The program also involves deploying your own LLM, referencing the content that is covered through the workshops.
+
+Successful completion of both the workshops and the final project will give Senior Engineers the requirement to become Principal Engineers, that allows them to work as project managers for our client/internal projects.
+
+## Project:
+
+An LLM model predetermined by the instructors. Each student will apply the concepts covered in class to deploy this.
+
+There will be in-person work sessions with the team following project assignment (Saturdays 3-4pm, SocSci 139)
+
+## Syllabus
+
+These cover foundational DevOps concepts.
+
+SYLLABUS NOT CURRENTLY UPDATE FOR THIS SEMESTER - WILL BE CHANGED SOON.
+
+## Schedule
+
+<table class="syllabus-table">
+  <thead>
+    <tr>
+      <th style="width:5%;">Week</th>
+      <th style="width:15%;">Date</th>
+      <th style="width:25%;">Topic</th>
+      <th style="width:45%;">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Sat Aug 30</td>
+      <td>Cloud Computing</td>
+      <td>
+        Cloud stuff<br>
+      </td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Sat Sep 06</td>
+      <td>CI/CD</td>
+      <td>
+        CI/CD stuff
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Sat Sep 13</td>
+      <td>frontend</td>
+      <td>
+        React
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Sat Sep 20</td>
+      <td>backend</td>
+      <td>
+        backend stuff
+      </td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Sat Sep 27</td>
+      <td>Containerization</td>
+      <td>
+        Docker stuff
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+## Suggested Pre-Requisites:
+
+We recommend prospective Senior Engineers to have the following programming experiences:
+
+-   CS101 or CS201 concurrently, or taken CS courses in high school (AP or not)
+
+-   Familiarity to code with Python
+
+-   Basic Understanding of Linear Algebra or Multivariable Calculus
+
+## Attendance:
+
+Synchronously attend the workshop each week (in-person preferred, Zoom if they cannot attend the workshop in-person). If Senior Engineers miss a workshop more than 3 times without advance notice or reasonable cause, they’ll be unable to be promoted to principal engineers. Reasonable causes for not attending workshops are either a) an immovable conflict during the time of the workshop or b) sickness/serious personal matters.
+
+**Those who have permanent scheduling conflicts during the time of the workshop must notify the division leads** when the training program starts, and can attend workshops asynchronously via recordings.
+
+During any missed workshop, the Senior Engineer is encouraged to read the slides for that week.
+
+
